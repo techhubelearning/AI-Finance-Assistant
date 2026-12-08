@@ -1,0 +1,11 @@
+
+date,description,type,category,amount
+2026-12-01,Monthly Salary,Income,Income,45000
+2026-12-02,Grocery Shopping,Expense,Groceries,2500
+2026-12-03,Electricity Bill,Expense,Utilities,1200
+2026-12-04,Bus Travel,Expense,Transport,650
+2026-12-05,Restaurant Dinner,Expense,Food,900
+2026-12-06,Online Shopping,Expense,Shopping,1800
+2026-12-07,Medical Expenses,Expense,Healthcare,450
+2026-12-08,Internet Bill,Expense,Utilities,800
+2026-12-08,Movie Tickets,Expense,Entertainment,500
